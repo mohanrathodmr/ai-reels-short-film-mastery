@@ -1347,5 +1347,20 @@ document.querySelectorAll('img,video,source,link').forEach(function(el){
  if(el.tagName==='VIDEO')el.load();
 });
 })();
-</script></body>
+</script><!-- Vercel Web Analytics (free Hobby) : visitors, pageviews, DM tap counting -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    var name = null;
+    if (href.indexOf("ig.me/m/") !== -1) name = "DM COURSE tap";
+    else if (href.indexOf("instagram.com/") !== -1) name = "Instagram tap";
+    else if (href.indexOf("youtube.com/") !== -1) name = "YouTube tap";
+    if (name) { try { window.va("event", { name: name }); } catch (err) {} }
+  }, true);
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
 </html>
