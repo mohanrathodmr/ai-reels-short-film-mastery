@@ -7,6 +7,20 @@
 <link rel="apple-touch-icon" href="assets/logo-ug-gold.webp">
 <title>AI Reels &amp; Short Film Mastery — Mohan Rathod</title>
 <meta name="description" content="Beginners ke liye simple Hindi/Hinglish mein AI reels aur short films banana seekho — 35 video lessons, 127 ready prompts, 11 templates aur 300+ realistic character sheets ke saath.">
+<link rel="canonical" href="https://ungraduateaistudio.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UnGraduate AI Studio">
+<meta property="og:title" content="AI Reels &amp; Short Film Mastery — Mohan Rathod">
+<meta property="og:description" content="Beginners ke liye simple Hindi/Hinglish mein AI reels aur short films banana seekho — 35 video lessons, 127 ready prompts, 11 templates aur 300+ realistic character sheets ke saath. Sirf ₹299.">
+<meta property="og:url" content="https://ungraduateaistudio.vercel.app/">
+<meta property="og:image" content="https://ungraduateaistudio.vercel.app/assets/logo-ug-gold.webp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Reels &amp; Short Film Mastery — Mohan Rathod">
+<meta name="twitter:description" content="Phone se cinematic AI reels banana seekho, simple Hindi/Hinglish mein. 35 lessons, 300+ character sheets, sirf ₹299.">
+<meta name="twitter:image" content="https://ungraduateaistudio.vercel.app/assets/logo-ug-gold.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"AI Reels & Short Film Mastery","description":"Beginner course to make cinematic AI reels and short films from a phone, taught in simple Hindi/Hinglish: story, character design, prompts, video generation, editing and reel growth.","url":"https://ungraduateaistudio.vercel.app/","inLanguage":["hi","en"],"provider":{"@type":"Organization","name":"UnGraduate AI Studio","url":"https://ungraduateaistudio.vercel.app/"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"online"},"offers":{"@type":"Offer","price":"299","priceCurrency":"INR","availability":"https://schema.org/InStock","url":"https://ungraduateaistudio.vercel.app/#join"}}
+</script>
 <link rel="preload" as="image" href="assets/hero-bg.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -380,6 +394,44 @@ section{padding:clamp(64px,8vw,104px) 0}
 .nav-in .btn{white-space:nowrap;flex:none}
 @media(max-width:1280px){.nav-links{display:none}}
 @media(max-width:700px){.nav-in .btn-sm{display:none}}
+
+/* ===== Useful additions 2026-12-26 ===== */
+.module details{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.module summary{cursor:pointer;font-weight:800;font-size:.92rem;color:#d4ff24;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:32px}
+.module summary::-webkit-details-marker{display:none}
+.module summary::after{content:"+";font-size:1.2rem;line-height:1}
+.module details[open] summary::after{content:"\2212"}
+.module details ul{margin-top:12px}
+.sheet img{cursor:zoom-in}
+.sheet-hint{margin-top:16px;color:var(--muted);font-size:.95rem}
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(3,4,7,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:24px}
+.lightbox.open{display:flex}
+.lightbox img{max-height:78vh;max-width:min(92vw,560px);border-radius:18px;border:1px solid var(--line2)}
+.lightbox figcaption{font-weight:800;font-size:1.05rem}
+.lightbox .lb-btns{display:flex;gap:10px}
+.lightbox button{min-width:52px;min-height:48px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:var(--ink);font:inherit;font-weight:800;cursor:pointer;padding:10px 20px}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.tl-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.tl-card .day{color:#d4ff24;font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.tl-card h3{font-size:1.12rem;margin:10px 0 8px}
+.tl-card p{color:var(--muted);font-size:.95rem}
+.tl-note{margin-top:18px;color:var(--muted);font-size:.95rem}
+@media(max-width:920px){.timeline{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.timeline{grid-template-columns:1fr}}
+.price-compare{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 6px}
+.price-compare div{background:rgba(212,255,36,.05);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.price-compare b{display:block;font-size:1.35rem}
+.price-compare span{color:var(--muted);font-size:.88rem}
+@media(max-width:560px){.price-compare{grid-template-columns:1fr}}
+.faq-search{max-width:760px;margin:34px auto 0}
+.faq-search input{width:100%;min-height:54px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:var(--panel);color:var(--ink);font:inherit;padding:14px 24px}
+.faq-search input:focus{outline:2px solid #d4ff24;outline-offset:2px}
+.faq-none{display:none;text-align:center;color:var(--muted);margin-top:22px}
+.share-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.share-row a,.share-row button{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:transparent;color:var(--ink);font:inherit;font-weight:800;font-size:.94rem;cursor:pointer}
+.share-row a:hover,.share-row button:hover{border-color:#d4ff24}
+#backTop{position:fixed;right:18px;bottom:96px;z-index:55;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(5,8,14,.95);color:#d4ff24;font-size:1.25rem;cursor:pointer;display:none}
+#backTop.show{display:block}
 </style>
 </head>
 <body>
@@ -506,13 +558,29 @@ section{padding:clamp(64px,8vw,104px) 0}
     <h2 class="h2 rv rv-d1">Zero se <em class="accent">viral reel</em> tak</h2>
     <p class="lead rv rv-d2">English weak hai? Koi baat nahi. Poora course simple Hindi/Hinglish mein hai, ek-ek step screen par dikha kar. 6 modules mein kul 35 AI-voice video lessons, koi confusion nahi.</p>
     <div class="modules">
-      <article class="module rv"><div class="num">01</div><h3>Shuruaat Aur Tools</h3><span class="lessons">5 video lessons</span><p>Welcome se homework tak — AI reel banti kaise hai, main kaunse free AI tools use karta hoon aur unse reel kaise banata hoon, aur phone chalega ya laptop.</p><ul><li>AI reel ka pura process samajhna</li><li>Mere free AI tools aur unka sahi use</li><li>Phone ya laptop — kya sahi rahega</li></ul></article>
-      <article class="module rv rv-d1"><div class="num">02</div><h3>Story Jo Roke</h3><span class="lessons">6 video lessons</span><p>Pehle 2 second mein viewer ko rokne wali kahani kaise chunein aur likhein.</p><ul><li>Mythology katha ko reel format mein badalna</li><li>Hook, twist aur emotional ending</li><li>30 second ki script ka formula</li></ul></article>
-      <article class="module rv rv-d2"><div class="num">03</div><h3>Character Design</h3><span class="lessons">6 video lessons</span><p>Har scene mein wahi chehra, wahi poshaak — character consistency ka pura system.</p><ul><li>Realistic character sheet banana</li><li>Face aur costume lock karna</li><li>300+ ready sheets ka use</li></ul></article>
-      <article class="module rv"><div class="num">04</div><h3>Prompt Mastery</h3><span class="lessons">6 video lessons</span><p>Camera angle, light aur movement — prompt likhne ka woh tareeka jo result badal de.</p><ul><li>Cinematic prompt structure</li><li>Realistic skin, no plastic look</li><li>127 ready prompts ka sahi use</li></ul></article>
-      <article class="module rv rv-d1"><div class="num">05</div><h3>Video Banana Aur Editing</h3><span class="lessons">6 video lessons</span><p>10-10 second ke clips jodkar smooth 30 second ki reel, phir voiceover, music aur cuts se film jaisa feel.</p><ul><li>Scene-by-scene generation</li><li>Continuity aur transitions</li><li>Hindi voiceover, music aur final export</li></ul></article>
-      <article class="module rv rv-d2"><div class="num">06</div><h3>Reel Growth</h3><span class="lessons">6 video lessons</span><p>Post karne ka sahi time, caption, hashtags aur page ko grow karne ki strategy.</p><ul><li>Posting routine jo sustain ho</li><li>Caption aur hashtag system</li><li>Views ko followers mein badalna</li></ul></article>
+      <article class="module rv"><div class="num">01</div><h3>Shuruaat Aur Tools</h3><span class="lessons">5 video lessons</span><p>Welcome se homework tak — AI reel banti kaise hai, main kaunse free AI tools use karta hoon aur unse reel kaise banata hoon, aur phone chalega ya laptop.</p><details><summary>Module mein kya-kya hai</summary><ul><li>AI reel ka pura process samajhna</li><li>Mere free AI tools aur unka sahi use</li><li>Phone ya laptop — kya sahi rahega</li></ul></details></article>
+      <article class="module rv rv-d1"><div class="num">02</div><h3>Story Jo Roke</h3><span class="lessons">6 video lessons</span><p>Pehle 2 second mein viewer ko rokne wali kahani kaise chunein aur likhein.</p><details><summary>Module mein kya-kya hai</summary><ul><li>Mythology katha ko reel format mein badalna</li><li>Hook, twist aur emotional ending</li><li>30 second ki script ka formula</li></ul></details></article>
+      <article class="module rv rv-d2"><div class="num">03</div><h3>Character Design</h3><span class="lessons">6 video lessons</span><p>Har scene mein wahi chehra, wahi poshaak — character consistency ka pura system.</p><details><summary>Module mein kya-kya hai</summary><ul><li>Realistic character sheet banana</li><li>Face aur costume lock karna</li><li>300+ ready sheets ka use</li></ul></details></article>
+      <article class="module rv"><div class="num">04</div><h3>Prompt Mastery</h3><span class="lessons">6 video lessons</span><p>Camera angle, light aur movement — prompt likhne ka woh tareeka jo result badal de.</p><details><summary>Module mein kya-kya hai</summary><ul><li>Cinematic prompt structure</li><li>Realistic skin, no plastic look</li><li>127 ready prompts ka sahi use</li></ul></details></article>
+      <article class="module rv rv-d1"><div class="num">05</div><h3>Video Banana Aur Editing</h3><span class="lessons">6 video lessons</span><p>10-10 second ke clips jodkar smooth 30 second ki reel, phir voiceover, music aur cuts se film jaisa feel.</p><details><summary>Module mein kya-kya hai</summary><ul><li>Scene-by-scene generation</li><li>Continuity aur transitions</li><li>Hindi voiceover, music aur final export</li></ul></details></article>
+      <article class="module rv rv-d2"><div class="num">06</div><h3>Reel Growth</h3><span class="lessons">6 video lessons</span><p>Post karne ka sahi time, caption, hashtags aur page ko grow karne ki strategy.</p><details><summary>Module mein kya-kya hai</summary><ul><li>Posting routine jo sustain ho</li><li>Caption aur hashtag system</li><li>Views ko followers mein badalna</li></ul></details></article>
     </div>
+  </div>
+</section>
+
+
+<section id="safar">
+  <div class="wrap">
+    <span class="kicker rv">Simple Plan</span>
+    <h2 class="h2 rv rv-d1">Pehli reel tak <em class="accent">ka safar</em></h2>
+    <p class="lead rv rv-d2">Roz 30-45 minute practice karo to pehli reel tak ka rasta kuch aisa dikhega. Ye ek simple plan hai, koi guarantee nahi — speed tumhari practice par hai.</p>
+    <div class="timeline">
+      <article class="tl-card rv"><div class="day">Day 1</div><h3>Tools + kahani</h3><p>Free tools samjho aur apni pehli katha chuno, hook ke saath.</p></article>
+      <article class="tl-card rv"><div class="day">Day 2-3</div><h3>Character + prompt</h3><p>Character sheet banao, chehra lock karo, cinematic prompt likho.</p></article>
+      <article class="tl-card rv"><div class="day">Day 4-5</div><h3>Clips + editing</h3><p>Scene clips generate karo, voiceover aur music ke saath jodo.</p></article>
+      <article class="tl-card rv"><div class="day">Day 6-7</div><h3>Post + seekho</h3><p>Caption aur hashtags ke saath reel post karo, phir result dekh kar agli reel behtar banao.</p></article>
+    </div>
+    <p class="tl-note rv">Koi jaldi nahi hai. Apni speed se seekho — course join karne ke baad lessons tumhare paas rahenge, jab chaaho dekho.</p>
   </div>
 </section>
 
@@ -531,6 +599,7 @@ section{padding:clamp(64px,8vw,104px) 0}
       <figure class="sheet s-med rv rv-d1"><img src="assets/img-37.webp" decoding="async" alt="Vishnu ji character sheet, chaar bhuja ke saath" loading="lazy"><figcaption><small>Character Sheet</small>Vishnu Ji</figcaption></figure>
       <figure class="sheet s-med rv rv-d2"><img src="assets/img-38.webp" decoding="async" alt="Pahad par khade Varaha Avatar" loading="lazy"><figcaption><small>Character Sheet</small>Varaha Avatar</figcaption></figure>
     </div>
+    <p class="sheet-hint rv">Kisi bhi sheet par tap karo, badi saaf dikhegi.</p>
     <div class="stats">
       <div class="stat rv"><div class="big"><span data-count="300">0</span>+</div><p>Character sheets course ke saath</p></div>
       <div class="stat rv rv-d1"><div class="big"><span data-count="35">0</span></div><p>Video lessons, 6 modules mein</p></div>
@@ -637,6 +706,12 @@ section{padding:clamp(64px,8vw,104px) 0}
         </div>
         <div class="price-big"><span class="now gold-text">₹299</span><span class="was">₹1,499</span></div>
       </div>
+      <div class="price-compare">
+        <div><b>₹1,499</b><span>Regular price</span></div>
+        <div><b>₹299</b><span>Launch price · ek baar payment</span></div>
+        <div><b>₹1,200 bachat</b><span>80% off, abhi join karne par</span></div>
+      </div>
+      <p class="tl-note" style="text-align:center">Koi monthly fees nahi. Ek baar ₹299 do, poora course pao.</p>
       <ul class="includes">
         <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>35 video lessons · 6 modules — story se reel growth tak</li>
         <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>300+ realistic character sheets</li>
@@ -669,6 +744,8 @@ section{padding:clamp(64px,8vw,104px) 0}
       <span class="kicker rv" style="justify-content:center">Aksar Poochhe Jaane Wale Sawaal</span>
       <h2 class="h2 rv rv-d1">Mann mein <em class="accent">sawaal</em> hai?</h2>
     </div>
+    <div class="faq-search rv"><input type="search" id="faqSearch" placeholder="Sawaal dhundho — jaise price, phone, certificate" aria-label="Sawaal dhundho"></div>
+    <p class="faq-none" id="faqNone">Ye sawaal nahi mila. Instagram par DM karke pooch lo, jawab mil jayega.</p>
     <div class="faq-list">
       <div class="faq rv"><button type="button" aria-expanded="false">Main bilkul beginner hoon. Kya ye course mere liye hai?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="ans"><p>Haan, ye course beginners ke liye hi banaya gaya hai. 35 video lessons mein story chunne se lekar reel post karne tak har step zero se, simple Hindi/Hinglish mein samjhaya gaya hai. Pehle se koi experience nahi chahiye.</p></div></div>
       <div class="faq rv"><button type="button" aria-expanded="false">Course kis language mein hoga?<span class="chev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="ans"><p>Video lessons simple Hindi/Hinglish mein hain — jaise hum roz baat karte hain. Prompt Book aur Templates Hinglish aur English dono mein milenge, taaki English wale students bhi aaram se padh sakein.</p></div></div>
@@ -694,6 +771,13 @@ section{padding:clamp(64px,8vw,104px) 0}
     <h2 class="rv rv-d1">Katha tumhare paas hai.<br><span class="gold-text">Ab use duniya tak pahunchao.</span></h2>
     <p class="rv rv-d2">DM ‘COURSE’ karo aur sirf ₹299 mein 35 video lessons, 127 prompts, 11 templates, 300+ character sheets aur community access pao.</p>
     <a class="btn btn-gold rv rv-d3" href="https://ig.me/m/ungraduate_aistudio">DM ‘COURSE’ — ₹299</a>
+    <div class="share-row rv rv-d3">
+      <a href="https://wa.me/?text=AI%20Reels%20%26%20Short%20Film%20Mastery%20%E2%80%94%20phone%20se%20cinematic%20AI%20reels%20banana%20seekho%2C%20simple%20Hindi%2FHinglish%20mein.%20Sirf%20%E2%82%B9299%3A%20https%3A%2F%2Fungraduateaistudio.vercel.app%2F" target="_blank" rel="noopener">WhatsApp par share karo</a>
+      <a href="https://twitter.com/intent/tweet?text=AI%20Reels%20%26%20Short%20Film%20Mastery%20%E2%80%94%20phone%20se%20cinematic%20AI%20reels%20seekho%2C%20sirf%20%E2%82%B9299&url=https%3A%2F%2Fungraduateaistudio.vercel.app%2F" target="_blank" rel="noopener">X par share karo</a>
+      <button type="button" id="shareCopy">Link copy karo</button>
+    </div>
+    <p class="tl-note rv rv-d3" style="text-align:center">Dost ko bhi reel banana seekhna hai? Ye page use bhej do.</p>
+
   </div>
 </section>
 
@@ -712,6 +796,12 @@ section{padding:clamp(64px,8vw,104px) 0}
   <div class="p"><b>₹299</b><s>₹1,499</s><small>Launch price · Join open hai</small></div>
   <a class="btn btn-gold" href="https://ig.me/m/ungraduate_aistudio">DM ‘COURSE’ Karo</a>
 </div>
+<figure class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Character sheet badi tasveer">
+  <img id="lbImg" src="" alt="">
+  <figcaption id="lbCap"></figcaption>
+  <div class="lb-btns"><button type="button" id="lbPrev">← Pehle</button><button type="button" id="lbClose">Band karo ✕</button><button type="button" id="lbNext">Aage →</button></div>
+</figure>
+<button type="button" id="backTop" aria-label="Upar jao">↑</button>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -941,7 +1031,39 @@ section{padding:clamp(64px,8vw,104px) 0}
     "Katha tumhare paas hai.": "You have the story.",
     "Ab use duniya tak pahunchao.": "Now take it to the world.",
     "DM ‘COURSE’ karo aur sirf ₹299 mein poora course, 300+ character sheets aur community access pao.": "DM ‘COURSE’ and get the full course, 300+ character sheets and community access for just ₹299.",
-    "DM ‘COURSE’ — ₹299": "DM ‘COURSE’ — Join for ₹299"
+    "DM ‘COURSE’ — ₹299": "DM ‘COURSE’ — Join for ₹299",
+    "Module mein kya-kya hai": "What is inside this module",
+    "Simple Plan": "Simple Plan",
+    "Pehli reel tak": "The journey to your",
+    "ka safar": "first reel",
+    "Roz 30-45 minute practice karo to pehli reel tak ka rasta kuch aisa dikhega. Ye ek simple plan hai, koi guarantee nahi — speed tumhari practice par hai.": "Practise 30-45 minutes a day and the road to your first reel looks like this. This is a simple plan, not a guarantee — your speed depends on your practice.",
+    "Day 1": "Day 1",
+    "Day 2-3": "Day 2-3",
+    "Day 4-5": "Day 4-5",
+    "Day 6-7": "Day 6-7",
+    "Tools + kahani": "Tools + story",
+    "Free tools samjho aur apni pehli katha chuno, hook ke saath.": "Understand the free tools and pick your first story, with a hook.",
+    "Character + prompt": "Character + prompt",
+    "Character sheet banao, chehra lock karo, cinematic prompt likho.": "Make the character sheet, lock the face, write a cinematic prompt.",
+    "Clips + editing": "Clips + editing",
+    "Scene clips generate karo, voiceover aur music ke saath jodo.": "Generate scene clips and join them with voiceover and music.",
+    "Post + seekho": "Post + learn",
+    "Caption aur hashtags ke saath reel post karo, phir result dekh kar agli reel behtar banao.": "Post the reel with caption and hashtags, then see the result and make the next one better.",
+    "Koi jaldi nahi hai. Apni speed se seekho — course join karne ke baad lessons tumhare paas rahenge, jab chaaho dekho.": "No hurry. Learn at your own speed — after joining, the lessons stay with you, watch whenever you like.",
+    "Kisi bhi sheet par tap karo, badi saaf dikhegi.": "Tap any sheet to see it big and clear.",
+    "Regular price": "Regular price",
+    "Launch price · ek baar payment": "Launch price · one-time payment",
+    "₹1,200 bachat": "Save ₹1,200",
+    "80% off, abhi join karne par": "80% off when you join now",
+    "Koi monthly fees nahi. Ek baar ₹299 do, poora course pao.": "No monthly fees. Pay ₹299 once, get the full course.",
+    "Ye sawaal nahi mila. Instagram par DM karke pooch lo, jawab mil jayega.": "That question was not found. Ask on Instagram DM, you will get an answer.",
+    "WhatsApp par share karo": "Share on WhatsApp",
+    "X par share karo": "Share on X",
+    "Link copy karo": "Copy link",
+    "Dost ko bhi reel banana seekhna hai? Ye page use bhej do.": "Does a friend also want to learn reel making? Send them this page.",
+    "← Pehle": "← Previous",
+    "Band karo ✕": "Close ✕",
+    "Aage →": "Next →"
   };
   var EN_ATTR = {
     "Beginners ke liye simple Hindi/Hinglish mein AI reels aur short films banana seekho — story, character, prompts, video generation, editing aur reel growth. 300+ realistic character sheets ke saath.": "Learn to make AI reels and short films in simple Hindi/Hinglish, made for beginners — story, character, prompts, video generation, editing and reel growth, with 300+ realistic character sheets.",
@@ -972,7 +1094,11 @@ section{padding:clamp(64px,8vw,104px) 0}
     "Vishnu ji character sheet, chaar bhuja ke saath": "Lord Vishnu character sheet, with four arms",
     "Pahad par khade Varaha Avatar": "Varaha Avatar standing on a mountain",
     "UnGraduate AI Studio UG logo": "UnGraduate AI Studio UG logo",
-    "Language / Bhasha": "Choose language"
+    "Language / Bhasha": "Choose language",
+    "Sawaal dhundho — jaise price, phone, certificate": "Search questions — like price, phone, certificate",
+    "Sawaal dhundho": "Search questions",
+    "Character sheet badi tasveer": "Character sheet large image",
+    "Upar jao": "Back to top"
   };
   var HI = {
     "Examples": "उदाहरण", "Kya Seekhoge": "क्या सीखेंगे", "Character Sheets": "कैरेक्टर शीट्स",
@@ -1088,7 +1214,38 @@ section{padding:clamp(64px,8vw,104px) 0}
     "DM ‘COURSE’ karo aur sirf ₹299 mein poora course, 300+ character sheets aur community access pao.": "DM ‘COURSE’ करें और सिर्फ़ ₹299 में पूरा कोर्स, 300+ कैरेक्टर शीट्स और समुदाय का एक्सेस पाएँ।",
     "DM ‘COURSE’ — ₹299": "DM ‘COURSE’ करें — ₹299 में जॉइन करें",
     "© 2026 Mohan Rathod · UnGraduate AI Studio": "© 2026 मोहन राठोड · UnGraduate AI Studio",
-    "Join Karo": "जॉइन करें", "Launch price · Join open hai": "लॉन्च कीमत · जॉइन खुला है"
+    "Join Karo": "जॉइन करें", "Launch price · Join open hai": "लॉन्च कीमत · जॉइन खुला है",
+    "Module mein kya-kya hai": "मॉड्यूल में क्या-क्या है",
+    "Pehli reel tak": "पहली रील तक",
+    "ka safar": "का सफ़र",
+    "Roz 30-45 minute practice karo to pehli reel tak ka rasta kuch aisa dikhega. Ye ek simple plan hai, koi guarantee nahi — speed tumhari practice par hai.": "रोज़ 30-45 मिनट अभ्यास करें तो पहली रील तक का रास्ता कुछ ऐसा दिखेगा। यह एक सरल योजना है, कोई गारंटी नहीं — गति आपके अभ्यास पर है।",
+    "Day 1": "दिन 1",
+    "Day 2-3": "दिन 2-3",
+    "Day 4-5": "दिन 4-5",
+    "Day 6-7": "दिन 6-7",
+    "Tools + kahani": "टूल्स + कहानी",
+    "Free tools samjho aur apni pehli katha chuno, hook ke saath.": "फ्री टूल्स समझें और हुक के साथ अपनी पहली कथा चुनें।",
+    "Character + prompt": "कैरेक्टर + प्रॉम्प्ट",
+    "Character sheet banao, chehra lock karo, cinematic prompt likho.": "कैरेक्टर शीट बनाएँ, चेहरा लॉक करें, सिनेमैटिक प्रॉम्प्ट लिखें।",
+    "Clips + editing": "क्लिप्स + एडिटिंग",
+    "Scene clips generate karo, voiceover aur music ke saath jodo.": "सीन क्लिप्स बनाएँ और वॉइसओवर व संगीत के साथ जोड़ें।",
+    "Post + seekho": "पोस्ट + सीखें",
+    "Caption aur hashtags ke saath reel post karo, phir result dekh kar agli reel behtar banao.": "कैप्शन और हैशटैग के साथ रील पोस्ट करें, फिर परिणाम देखकर अगली रील बेहतर बनाएँ।",
+    "Koi jaldi nahi hai. Apni speed se seekho — course join karne ke baad lessons tumhare paas rahenge, jab chaaho dekho.": "कोई जल्दी नहीं है। अपनी गति से सीखें — जॉइन करने के बाद लेसन आपके पास रहेंगे, जब चाहें देखें।",
+    "Kisi bhi sheet par tap karo, badi saaf dikhegi.": "किसी भी शीट पर टैप करें, बड़ी और साफ़ दिखेगी।",
+    "Regular price": "सामान्य कीमत",
+    "Launch price · ek baar payment": "लॉन्च कीमत · एक बार भुगतान",
+    "₹1,200 bachat": "₹1,200 बचत",
+    "80% off, abhi join karne par": "अभी जॉइन करने पर 80% छूट",
+    "Koi monthly fees nahi. Ek baar ₹299 do, poora course pao.": "कोई मासिक फीस नहीं। एक बार ₹299 दें, पूरा कोर्स पाएँ।",
+    "Ye sawaal nahi mila. Instagram par DM karke pooch lo, jawab mil jayega.": "यह सवाल नहीं मिला। Instagram पर DM करके पूछ लें, जवाब मिल जाएगा।",
+    "WhatsApp par share karo": "WhatsApp पर साझा करें",
+    "X par share karo": "X पर साझा करें",
+    "Link copy karo": "लिंक कॉपी करें",
+    "Dost ko bhi reel banana seekhna hai? Ye page use bhej do.": "दोस्त को भी रील बनाना सीखना है? यह पेज उसे भेज दें।",
+    "← Pehle": "← पहले",
+    "Band karo ✕": "बंद करें ✕",
+    "Aage →": "आगे →"
   };
   var MR = {
     "Examples": "उदाहरणे", "Kya Seekhoge": "काय शिकाल", "Character Sheets": "कॅरेक्टर शीट्स",
@@ -1204,7 +1361,38 @@ section{padding:clamp(64px,8vw,104px) 0}
     "DM ‘COURSE’ karo aur sirf ₹299 mein poora course, 300+ character sheets aur community access pao.": "DM ‘COURSE’ करा आणि फक्त ₹299 मध्ये संपूर्ण कोर्स, 300+ कॅरेक्टर शीट्स आणि समुदायाचा प्रवेश मिळवा.",
     "DM ‘COURSE’ — ₹299": "DM ‘COURSE’ करा — ₹299 मध्ये जॉईन करा",
     "© 2026 Mohan Rathod · UnGraduate AI Studio": "© 2026 मोहन राठोड · UnGraduate AI Studio",
-    "Join Karo": "जॉईन करा", "Launch price · Join open hai": "लॉन्च किंमत · जॉईन सुरू आहे"
+    "Join Karo": "जॉईन करा", "Launch price · Join open hai": "लॉन्च किंमत · जॉईन सुरू आहे",
+    "Module mein kya-kya hai": "मॉड्यूलमध्ये काय-काय आहे",
+    "Pehli reel tak": "पहिल्या रीलपर्यंत",
+    "ka safar": "चा प्रवास",
+    "Roz 30-45 minute practice karo to pehli reel tak ka rasta kuch aisa dikhega. Ye ek simple plan hai, koi guarantee nahi — speed tumhari practice par hai.": "रोज 30-45 मिनिटे सराव केलात तर पहिल्या रीलपर्यंतचा रस्ता असा दिसेल. ही एक साधी योजना आहे, हमी नाही — वेग तुमच्या सरावावर आहे.",
+    "Day 1": "दिवस 1",
+    "Day 2-3": "दिवस 2-3",
+    "Day 4-5": "दिवस 4-5",
+    "Day 6-7": "दिवस 6-7",
+    "Tools + kahani": "टूल्स + कथा",
+    "Free tools samjho aur apni pehli katha chuno, hook ke saath.": "फ्री टूल्स समजा आणि हुकसह तुमची पहिली कथा निवडा.",
+    "Character + prompt": "कॅरेक्टर + प्रॉम्प्ट",
+    "Character sheet banao, chehra lock karo, cinematic prompt likho.": "कॅरेक्टर शीट बनवा, चेहरा लॉक करा, सिनेमॅटिक प्रॉम्प्ट लिहा.",
+    "Clips + editing": "क्लिप्स + एडिटिंग",
+    "Scene clips generate karo, voiceover aur music ke saath jodo.": "सीन क्लिप्स बनवा आणि व्हॉइसओव्हर व संगीतासह जोडा.",
+    "Post + seekho": "पोस्ट + शिका",
+    "Caption aur hashtags ke saath reel post karo, phir result dekh kar agli reel behtar banao.": "कॅप्शन आणि हॅशटॅगसह रील पोस्ट करा, मग निकाल पाहून पुढची रील चांगली बनवा.",
+    "Koi jaldi nahi hai. Apni speed se seekho — course join karne ke baad lessons tumhare paas rahenge, jab chaaho dekho.": "काही घाई नाही. तुमच्या वेगाने शिका — जॉईन केल्यानंतर लेसन्स तुमच्याकडे राहतील, जेव्हा हवे तेव्हा पहा.",
+    "Kisi bhi sheet par tap karo, badi saaf dikhegi.": "कोणत्याही शीटवर टॅप करा, मोठी आणि स्पष्ट दिसेल.",
+    "Regular price": "नियमित किंमत",
+    "Launch price · ek baar payment": "लॉन्च किंमत · एकदाच पेमेंट",
+    "₹1,200 bachat": "₹1,200 बचत",
+    "80% off, abhi join karne par": "आता जॉईन केल्यावर 80% सूट",
+    "Koi monthly fees nahi. Ek baar ₹299 do, poora course pao.": "मासिक फी नाही. एकदा ₹299 द्या, पूर्ण कोर्स मिळवा.",
+    "Ye sawaal nahi mila. Instagram par DM karke pooch lo, jawab mil jayega.": "हा प्रश्न सापडला नाही. Instagram वर DM करून विचारा, उत्तर मिळेल.",
+    "WhatsApp par share karo": "WhatsApp वर शेअर करा",
+    "X par share karo": "X वर शेअर करा",
+    "Link copy karo": "लिंक कॉपी करा",
+    "Dost ko bhi reel banana seekhna hai? Ye page use bhej do.": "मित्रालाही रील बनवायला शिकायचे आहे? हे पेज त्याला पाठवा.",
+    "← Pehle": "← मागे",
+    "Band karo ✕": "बंद करा ✕",
+    "Aage →": "पुढे →"
   };
   var HI_ATTR = {
     "Beginners ke liye simple Hindi/Hinglish mein AI reels aur short films banana seekho — story, character, prompts, video generation, editing aur reel growth. 300+ realistic character sheets ke saath.": "शुरुआती लोगों के लिए सरल हिंदी/हिंग्लिश में AI रील्स और शॉर्ट फ़िल्में बनाना सीखें — कहानी, कैरेक्टर, प्रॉम्प्ट, वीडियो जनरेशन, एडिटिंग और रील ग्रोथ, 300+ यथार्थवादी कैरेक्टर शीट्स के साथ।",
@@ -1239,7 +1427,11 @@ section{padding:clamp(64px,8vw,104px) 0}
     "Shiv ji character sheet, neelay shareer aur trishul ke saath": "भगवान शिव कैरेक्टर शीट, नीले शरीर और त्रिशूल के साथ",
     "Vishnu ji character sheet, chaar bhuja ke saath": "भगवान विष्णु कैरेक्टर शीट, चार भुजाओं के साथ",
     "Pahad par khade Varaha Avatar": "पहाड़ पर खड़े वराह अवतार",
-    "UnGraduate AI Studio UG logo": "UnGraduate AI Studio का UG लोगो"
+    "UnGraduate AI Studio UG logo": "UnGraduate AI Studio का UG लोगो",
+    "Sawaal dhundho — jaise price, phone, certificate": "सवाल खोजें — जैसे कीमत, फ़ोन, सर्टिफिकेट",
+    "Sawaal dhundho": "सवाल खोजें",
+    "Character sheet badi tasveer": "कैरेक्टर शीट बड़ी तस्वीर",
+    "Upar jao": "ऊपर जाएँ"
   };
   var MR_ATTR = {
     "Beginners ke liye simple Hindi/Hinglish mein AI reels aur short films banana seekho — story, character, prompts, video generation, editing aur reel growth. 300+ realistic character sheets ke saath.": "नवशिक्यांसाठी सोप्या हिंदी/हिंग्लिशमध्ये AI रील्स आणि शॉर्ट फिल्म्स बनवायला शिका — कथा, कॅरेक्टर, प्रॉम्प्ट, व्हिडिओ निर्मिती, एडिटिंग आणि रील ग्रोथ, 300+ वास्तववादी कॅरेक्टर शीट्ससह.",
@@ -1274,7 +1466,11 @@ section{padding:clamp(64px,8vw,104px) 0}
     "Shiv ji character sheet, neelay shareer aur trishul ke saath": "भगवान शिव कॅरेक्टर शीट, निळे शरीर आणि त्रिशूलासह",
     "Vishnu ji character sheet, chaar bhuja ke saath": "भगवान विष्णू कॅरेक्टर शीट, चार भुजांसह",
     "Pahad par khade Varaha Avatar": "पर्वतावर उभे वराह अवतार",
-    "UnGraduate AI Studio UG logo": "UnGraduate AI Studio चा UG लोगो"
+    "UnGraduate AI Studio UG logo": "UnGraduate AI Studio चा UG लोगो",
+    "Sawaal dhundho — jaise price, phone, certificate": "प्रश्न शोधा — जसे किंमत, फोन, सर्टिफिकेट",
+    "Sawaal dhundho": "प्रश्न शोधा",
+    "Character sheet badi tasveer": "कॅरेक्टर शीट मोठे चित्र",
+    "Upar jao": "वर जा"
   };
 
 
@@ -1432,8 +1628,8 @@ section{padding:clamp(64px,8vw,104px) 0}
         mr: has(MR_ATTR, v) ? MR_ATTR[v] : v});
     }
   }
-  document.querySelectorAll("[alt],[aria-label]").forEach(function(el){
-    collectAttr(el, "alt"); collectAttr(el, "aria-label");
+  document.querySelectorAll("[alt],[aria-label],[placeholder]").forEach(function(el){
+    collectAttr(el, "alt"); collectAttr(el, "aria-label"); collectAttr(el, "placeholder");
   });
   var meta = document.querySelector('meta[name="description"]');
   if(meta) collectAttr(meta, "content");
@@ -1488,6 +1684,40 @@ document.querySelectorAll("[data-reel]").forEach(function(card){
   else if(v.muted){vids.forEach(function(o){if(o!==v)o.muted=true;});v.muted=false;setBadge(v,"Sound On");}
   else{v.pause();v.dataset.userPaused="1";setBadge(v,"Tap \u00b7 Play");}
  });});
+})();
+</script>
+<script>
+(function(){"use strict";
+  var sheets=Array.prototype.slice.call(document.querySelectorAll(".sheet img"));
+  var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap"),cur=0;
+  function show(i){cur=(i+sheets.length)%sheets.length;var im=sheets[cur];lbImg.src=im.src;lbImg.alt=im.alt;
+    var cap=im.closest("figure").querySelector("figcaption");lbCap.textContent=cap?cap.textContent.trim():"";
+    lb.classList.add("open");document.body.style.overflow="hidden";}
+  function hide(){lb.classList.remove("open");document.body.style.overflow="";}
+  sheets.forEach(function(im,i){im.addEventListener("click",function(){show(i);});});
+  document.getElementById("lbClose").addEventListener("click",hide);
+  document.getElementById("lbPrev").addEventListener("click",function(){show(cur-1);});
+  document.getElementById("lbNext").addEventListener("click",function(){show(cur+1);});
+  lb.addEventListener("click",function(e){if(e.target===lb)hide();});
+  document.addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;
+    if(e.key==="Escape")hide();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1);});
+
+  var fs=document.getElementById("faqSearch"),none=document.getElementById("faqNone");
+  if(fs){fs.addEventListener("input",function(){var q=fs.value.trim().toLowerCase(),any=false;
+    document.querySelectorAll(".faq").forEach(function(f){
+      var hit=!q||f.textContent.toLowerCase().indexOf(q)>-1;
+      f.style.display=hit?"":"none";if(hit)any=true;});
+    none.style.display=any?"none":"block";});}
+
+  var sc=document.getElementById("shareCopy");
+  if(sc){sc.addEventListener("click",function(){
+    var url="https://ungraduateaistudio.vercel.app/";
+    function done(){var t=document.getElementById("toast");t.textContent="Link copy ho gaya. Dost ko bhej do.";t.classList.add("show");setTimeout(function(){t.classList.remove("show");},2600);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done).catch(done);}else{done();}});}
+
+  var bt=document.getElementById("backTop");
+  window.addEventListener("scroll",function(){bt.classList.toggle("show",window.scrollY>1400);},{passive:true});
+  bt.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
 })();
 </script>
 <!-- Vercel Web Analytics (free Hobby) : visitors, pageviews, DM tap counting -->
