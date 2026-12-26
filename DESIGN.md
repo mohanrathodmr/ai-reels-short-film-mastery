@@ -32,3 +32,9 @@ No personal photo.
 - Reels: preload="metadata", posters, lazy images, compressed WebP
 - Assets ship via assets-src/*.b64 decoded by build.mjs into dist/assets
 - New asset filenames on change (immutable cache headers)
+
+## Clean premium pass (2026-12-26)
+Removed marquee, duplicate outcomes section, spotlight/beam/scroll-progress/magnetic/Anime.js overload, floating hero cards.
+Order: Hero (what/for whom/₹299/DM CTA) → reels proof → 6 modules → sheets+bonuses (what you get) → tools/who → about → price + 3 join steps → FAQ → final CTA.
+One primary CTA everywhere: DM 'COURSE' — ₹299 (ig.me/m/ungraduate_aistudio). Gold UG logo in nav, about, footer, favicon.
+Calmer midnight/acid-lime/cobalt, flat cards, generous spacing, readable type.
