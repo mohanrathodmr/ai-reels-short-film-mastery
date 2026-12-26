@@ -1,24 +1,28 @@
 # DESIGN.md — AI Reels & Short Film Mastery
 
 ## Identity
-Dark cinematic black + gold. Mythology film-poster feel, premium course product page.
-UG logo only; no personal photo.
+Midnight cinematic product page in Mohan's reference style (earbuds/Porsche/HUMAN NEXT
+references): huge mixed typography, one bold accent system, cinematic hero visual.
+UG gold logo in About/Mentor section (logo-ug-gold.webp); nav/footer small logo.
+No personal photo.
 
 ## Tokens
-- Background: #070605 / #0d0b08, panel #12100b
-- Gold: #d4af37, light gold #f0d98c, deep gold #9a7b24
-- Ink: #f5eedd, muted #b8ab8d
-- Lines: rgba(212,175,55,.22)
+- Background: midnight black #030407 / #06090f, panel #0a0e16
+- Accent: acid lime #D4FF24 (primary CTA/highlights), electric cobalt #1558C9 (secondary)
+- Gold only in UG logo/character imagery as brand nod
+- Ink: #f4f7ff, muted #a9b4c8
 
 ## Type
-- Display: Cinzel (headlines), Cormorant Garamond italic accents
+- Display: Archivo 800/900 + Cinzel, Cormorant Garamond italic accent words
 - Body: Manrope; Hindi/Marathi: Mukta + Tiro Devanagari Hindi
-- Hero clamp(3.2rem, 10vw, 7.2rem)
+- Hero clamp up to 7.2rem
 
-## Motion
-- Scroll reveal (.rv, IntersectionObserver), marquee, gold shine
-- Anime.js stagger on outcome/step/who cards, CDN with fallback
-- prefers-reduced-motion respected
+## Motion (21 Design Sites patterns, recreated original)
+- Anime.js (MIT, CDN + fallback) stagger on outcome/step/who cards
+- Magic UI-style spotlight hover on cards, Aceternity-style border beam on price card,
+  React Bits-style marquee + animated headline word, magnetic primary CTA (fine pointer)
+- Scroll progress bar (cobalt→lime), scroll reveal (.rv, IntersectionObserver)
+- prefers-reduced-motion respected everywhere
 
 ## Rules
 - No fake reviews, students, income or viral guarantees
@@ -27,3 +31,4 @@ UG logo only; no personal photo.
 - Language toggle English/Hinglish/Hindi/Marathi must keep working
 - Reels: preload="metadata", posters, lazy images, compressed WebP
 - Assets ship via assets-src/*.b64 decoded by build.mjs into dist/assets
+- New asset filenames on change (immutable cache headers)

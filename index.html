@@ -316,6 +316,19 @@ em.accent{font-family:"Cormorant Garamond",serif;font-style:italic;color:#d4ff24
 .who-card.yes{background:linear-gradient(160deg,rgba(212,255,36,.13),#05070c)}
 .hero::before{content:"AI REELS · SHORT FILM · MASTERY";position:absolute;left:14px;top:50%;transform:rotate(180deg);writing-mode:vertical-rl;font-size:.68rem;letter-spacing:.42em;color:#72809a;font-weight:800;z-index:3}
 @media(max-width:860px){.hero::before{display:none}}
+
+/* polish pass: 21 design sites patterns, recreated original */
+#scrollProgress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#1558c9,#d4ff24);z-index:80;pointer-events:none}
+.spot{position:relative}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(212,255,36,.13),rgba(21,88,201,.08) 45%,transparent 65%)}
+.spot:hover::after{opacity:1}
+.price-card::after{content:"";position:absolute;inset:0;border-radius:28px;padding:1px;pointer-events:none;background:conic-gradient(from var(--beam,0deg),transparent 0 78%,#d4ff24 88%,#1558c9 94%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:beamspin 5.5s linear infinite}
+@property --beam{syntax:"<angle>";initial-value:0deg;inherits:false}
+@keyframes beamspin{to{--beam:360deg}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #d4ff24;outline-offset:3px;border-radius:8px}
+.btn{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.btn:hover{box-shadow:0 14px 34px rgba(212,255,36,.18)}
+@media(prefers-reduced-motion:reduce){.price-card::after{animation:none}#scrollProgress{display:none}}
 </style>
 </head>
 <body>
@@ -1485,5 +1498,22 @@ window.addEventListener('load',function(){
 });
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+
+<script>
+(function(){
+ var bar=document.createElement('div');bar.id='scrollProgress';document.body.appendChild(bar);
+ addEventListener('scroll',function(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';},{passive:true});
+ document.querySelectorAll('.outcome-card,.step-card,.who-card,.mod-card,.faq-item,.price-card').forEach(function(el){
+   el.classList.add('spot');
+   el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');el.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');});
+ });
+ if(matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+   document.querySelectorAll('.btn-primary').forEach(function(b){
+     b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.12)+'px,'+((e.clientY-r.top-r.height/2)*.22)+'px)';});
+     b.addEventListener('pointerleave',function(){b.style.transform='';});
+   });
+ }
+})();
+</script>
 </body>
 </html>
