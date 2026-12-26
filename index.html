@@ -149,10 +149,10 @@ html[lang="hi"] .kicker,html[lang="mr"] .kicker,html[lang="hi"] .hero-badge,html
 .reel-card{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--panel);cursor:pointer;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .5s,box-shadow .5s}
 .reel-card:hover{transform:translateY(-8px);border-color:var(--line2);box-shadow:0 30px 60px rgba(0,0,0,.6)}
 .reel-card video{width:100%;aspect-ratio:9/15.5;object-fit:cover}
-.reel-meta{position:absolute;inset:auto 0 0;padding:52px 18px 16px;background:linear-gradient(transparent,rgba(4,3,2,.92));pointer-events:none}
+.reel-meta{position:absolute;inset:auto 0 52px;padding:52px 18px 16px;background:linear-gradient(transparent,rgba(4,3,2,.92));pointer-events:none}
 .reel-meta h3{font-size:1.02rem;font-weight:700}
 .reel-meta p{font-size:.82rem;color:var(--muted)}
-.sound-badge{position:absolute;top:14px;right:14px;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(8,6,4,.72);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.7rem;font-weight:800;letter-spacing:.06em;color:var(--gold2);backdrop-filter:blur(6px)}
+.sound-badge{pointer-events:none;position:absolute;top:14px;right:14px;z-index:2;display:inline-flex;align-items:center;gap:6px;background:rgba(8,6,4,.72);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.7rem;font-weight:800;letter-spacing:.06em;color:var(--gold2);backdrop-filter:blur(6px)}
 @media(max-width:920px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:14px}}
 @media(max-width:430px){.reel-meta h3{font-size:.92rem}.reel-meta p{font-size:.76rem}}
 
@@ -502,7 +502,7 @@ body.sheets-blurred .sheet img,body.sheets-blurred .lightbox img{filter:blur(18p
       <figure class="float-card a"><img src="assets/varaha-portrait.webp" decoding="async" alt="Varaha Avatar ka realistic AI portrait, golden mukut ke saath"></figure>
       <div class="phone" id="phone">
         <span class="notch" aria-hidden="true"></span>
-        <video src="assets/reel-6.mp4" poster="assets/img-7.webp" muted loop playsinline aria-label="Shiv ji ki AI reel ka preview" preload="metadata" autoplay></video>
+        <video src="assets/reel-6-v2.mp4" poster="assets/img-7.webp" muted loop playsinline aria-label="Shiv ji ki AI reel ka preview" preload="auto" autoplay></video>
         <span class="phone-tag">Ye reel course mein banana seekhoge</span>
       </div>
       <figure class="float-card b"><img src="assets/hanuman-card.webp" decoding="async" alt="Hanuman ji ki character sheet, mandir mein gada ke saath"></figure>
@@ -520,42 +520,42 @@ body.sheets-blurred .sheet img,body.sheets-blurred .lightbox img{filter:blur(18p
         <div class="gallery-grid">
       <article class="reel-card rv" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-41.mp4" poster="assets/img-42.webp" muted loop playsinline aria-label="RUKO motion graphics course reel ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-41-v2.mp4" poster="assets/img-42.webp" loop playsinline aria-label="RUKO motion graphics course reel ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>RUKO! AI Reel Banana Hai?</h3><p>Motion graphics reel · deep purple + gold</p></div>
       </article>
       <article class="reel-card rv rv-d1" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-43.mp4" poster="assets/img-44.webp" muted loop playsinline aria-label="Saanp ke kaatne par sach batane wali educational reel ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-43-v2.mp4" poster="assets/img-44.webp" loop playsinline aria-label="Saanp ke kaatne par sach batane wali educational reel ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>Saanp Ne Kaat Liya?</h3><p>Educational reel · jhaad-phoonk vs sach</p></div>
       </article>
       <article class="reel-card rv" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-19.mp4" poster="assets/img-20.webp" muted loop playsinline aria-label="Ram dhanush short film ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-19-v2.mp4" poster="assets/img-20.webp" loop playsinline aria-label="Ram dhanush short film ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>Ram Dhanush</h3><p>Cinematic short film · darbar scene</p></div>
       </article>
       <article class="reel-card rv rv-d1" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-21.mp4" poster="assets/img-22.webp" muted loop playsinline aria-label="Barf par dhyaan mein Shiv ji ki reel ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-21-v2.mp4" poster="assets/img-22.webp" loop playsinline aria-label="Barf par dhyaan mein Shiv ji ki reel ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>Shiva Dhyaan</h3><p>Himalaya par dhyaan · 30 sec reel</p></div>
       </article>
       <article class="reel-card rv rv-d2" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-23.mp4" poster="assets/img-24.webp" muted loop playsinline aria-label="Samundar kinare Hanuman ji ki reel ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-23-v2.mp4" poster="assets/img-24.webp" loop playsinline aria-label="Samundar kinare Hanuman ji ki reel ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>Hanuman Ji</h3><p>Samundar kinare · bhakti reel</p></div>
       </article>
       <article class="reel-card rv rv-d3" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-25.mp4" poster="assets/img-26.webp" muted loop playsinline aria-label="Sher ke saath realistic AI reel ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-25-v2.mp4" poster="assets/img-26.webp" loop playsinline aria-label="Sher ke saath realistic AI reel ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>Sher Ke Saath</h3><p>Sirf mythology nahi · realistic scene</p></div>
       </article>
       <article class="reel-card rv" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-27.mp4" poster="assets/img-28.webp" muted loop playsinline aria-label="Jalti Lanka mein Hanuman ji ki short film ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-27-v2.mp4" poster="assets/img-28.webp" loop playsinline aria-label="Jalti Lanka mein Hanuman ji ki short film ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>Hanuman Lanka Dahan</h3><p>Jalti Lanka · cinematic short film</p></div>
       </article>
       <article class="reel-card rv rv-d1" data-reel>
         <span class="sound-badge">Tap · Sound On</span>
-        <video src="assets/reel-29.mp4" poster="assets/img-30.webp" muted loop playsinline aria-label="Ram aur Hanuman ji ke milan ki short film ka preview" controls preload="metadata"></video>
+        <video src="assets/reel-29-v2.mp4" poster="assets/img-30.webp" loop playsinline aria-label="Ram aur Hanuman ji ke milan ki short film ka preview" controls preload="none"></video>
         <div class="reel-meta"><h3>Ram–Hanuman Milan</h3><p>Vanar sena ke saath · cinematic short film</p></div>
       </article>
     </div>
@@ -1684,21 +1684,18 @@ body.sheets-blurred .sheet img,body.sheets-blurred .lightbox img{filter:blur(18p
 </script>
 <script>
 (function(){"use strict";
-var vids=Array.prototype.slice.call(document.querySelectorAll("[data-reel] video, .phone video"));
-function badge(v){var c=v.closest("[data-reel]");return c?c.querySelector(".sound-badge"):null;}
-function setBadge(v,t){var b=badge(v);if(b)b.textContent=t;}
-var vio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
- if(e.isIntersecting){if(v.dataset.userPaused==="1")return;v.muted=true;v.play().catch(function(){});}
- else v.pause();});},{threshold:.35});
-vids.forEach(function(v){vio.observe(v);});
-document.querySelectorAll("[data-reel]").forEach(function(card){
- card.addEventListener("click",function(ev){var v=card.querySelector("video");
-  if(ev.target===v){var r=v.getBoundingClientRect();if(ev.clientY>r.bottom-56)return;}
-  if(v.paused){vids.forEach(function(o){if(o!==v)o.muted=true;});v.muted=false;v.dataset.userPaused="";
-   v.play().then(function(){setBadge(v,"Sound On");}).catch(function(){v.muted=true;v.play().catch(function(){});setBadge(v,"Tap \u00b7 Sound On");});}
-  else if(v.muted){vids.forEach(function(o){if(o!==v)o.muted=true;});v.muted=false;setBadge(v,"Sound On");}
-  else{v.pause();v.dataset.userPaused="1";setBadge(v,"Tap \u00b7 Play");}
- });});
+/* Videos: native controls only. No autoplay observer, no card click handler:
+   both fought the native play/pause toggle on phones. Gallery preload=none,
+   tap play = sound ke saath chalega. Hero muted autoplay alag hai. */
+document.querySelectorAll("[data-reel] video").forEach(function(v){
+  v.addEventListener("play",function(){
+    document.querySelectorAll("[data-reel] video").forEach(function(o){if(o!==v&&!o.paused)o.pause();});
+    var b=v.closest("[data-reel]").querySelector(".sound-badge");if(b)b.textContent="Playing";
+  });
+  v.addEventListener("pause",function(){
+    var b=v.closest("[data-reel]").querySelector(".sound-badge");if(b)b.textContent="Tap \u00b7 Play";
+  });
+});
 })();
 </script>
 <script>
