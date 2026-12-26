@@ -10,7 +10,7 @@
 <link rel="preload" as="image" href="assets/hero-bg.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Mukta:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Mukta:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme:dark;
@@ -300,6 +300,22 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--faint);font-s
 @media(max-width:860px){.outcome-grid,.join-steps{grid-template-columns:1fr}.who-grid{grid-template-columns:1fr}.step-card:not(:last-child)::after{content:"↓";right:auto;left:26px;top:auto;bottom:-18px}.roadmap-line{flex-wrap:wrap}.roadmap-line div{flex:1 1 33%}}
 @media(prefers-reduced-motion:reduce){.btn-primary::after{display:none}}
 .nav-links a{white-space:nowrap}@media(max-width:1180px){.nav-links{gap:18px!important;font-size:.92rem}}
+
+/* ===== Reference style: midnight + cobalt + acid lime (2026-12-26) ===== */
+:root{--bg:#030407;--bg2:#06090f;--panel:#0a0e16;--panel2:#0d1220;--gold:#d4ff24;--gold2:#eaff8a;--gold3:#9fbf12;--ink:#f4f7ff;--muted:#a9b4c8;--faint:#72809a;--line:rgba(212,255,36,.2);--line2:rgba(21,88,201,.55)}
+body{background:#030407}
+h1,h2,h3{font-family:"Archivo",sans-serif;letter-spacing:-.02em}
+em.accent{font-family:"Cormorant Garamond",serif;font-style:italic;color:#d4ff24}
+.gold-text{background:linear-gradient(100deg,#1558c9,#4d8dff 45%,#d4ff24 100%);-webkit-background-clip:text;background-clip:text}
+.kicker{color:#d4ff24}
+.btn-primary,.lang-toggle button.active{background:linear-gradient(100deg,#d4ff24,#b8e617)!important;color:#0a1200!important;box-shadow:0 10px 34px rgba(212,255,36,.28)}
+.outcome-card,.step-card{background:linear-gradient(160deg,#0d1424,#05070c)}
+.outcome-card .num,.step-card .step-no{color:#d4ff24;-webkit-text-stroke-color:#d4ff24}
+.tool-chip{border-color:rgba(21,88,201,.6);background:rgba(21,88,201,.14)}
+.tool-chip span{color:#7db0ff}
+.who-card.yes{background:linear-gradient(160deg,rgba(212,255,36,.13),#05070c)}
+.hero::before{content:"AI REELS · SHORT FILM · MASTERY";position:absolute;left:14px;top:50%;transform:rotate(180deg);writing-mode:vertical-rl;font-size:.68rem;letter-spacing:.42em;color:#72809a;font-weight:800;z-index:3}
+@media(max-width:860px){.hero::before{display:none}}
 </style>
 </head>
 <body>
