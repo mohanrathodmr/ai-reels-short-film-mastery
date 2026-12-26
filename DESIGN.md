@@ -38,3 +38,5 @@ Removed marquee, duplicate outcomes section, spotlight/beam/scroll-progress/magn
 Order: Hero (what/for whom/₹299/DM CTA) → reels proof → 6 modules → sheets+bonuses (what you get) → tools/who → about → price + 3 join steps → FAQ → final CTA.
 One primary CTA everywhere: DM 'COURSE' — ₹299 (ig.me/m/ungraduate_aistudio). Gold UG logo in nav, about, footer, favicon.
 Calmer midnight/acid-lime/cobalt, flat cards, generous spacing, readable type.
+
+Sheet protection (2026-12-26): public sheets are 480px watermarked previews (img-31..38-preview.webp); the old img-31..38.webp names serve the same watermarked preview so cached URLs never expose clean originals. Clean originals are not in this repo/site.

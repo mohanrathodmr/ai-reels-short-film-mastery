@@ -432,6 +432,17 @@ section{padding:clamp(64px,8vw,104px) 0}
 .share-row a:hover,.share-row button:hover{border-color:#d4ff24}
 #backTop{position:fixed;right:18px;bottom:96px;z-index:55;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(5,8,14,.95);color:#d4ff24;font-size:1.25rem;cursor:pointer;display:none}
 #backTop.show{display:block}
+
+/* ===== Sheet screenshot deterrents 2026-12-26 ===== */
+.sheet,.lightbox .lb-wrap{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.sheet img,.lightbox img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;user-drag:none}
+.sheet::after{content:"UG \00B7 PREVIEW";position:absolute;top:14px;right:12px;z-index:2;padding:5px 10px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(3,4,7,.45);color:rgba(255,255,255,.85);font-size:.62rem;font-weight:800;letter-spacing:.18em;pointer-events:none}
+.sheet figcaption{z-index:2}
+.sheet-note{margin-top:10px;color:var(--muted);font-size:.92rem}
+.lightbox .lb-wrap{position:relative;display:inline-block;line-height:0}
+.lightbox .lb-wrap::after{content:"UG \00B7 PREVIEW";position:absolute;top:14px;right:12px;padding:6px 11px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(3,4,7,.45);color:rgba(255,255,255,.85);font-size:.64rem;font-weight:800;letter-spacing:.18em;pointer-events:none}
+body.sheets-blurred .sheet img,body.sheets-blurred .lightbox img{filter:blur(18px) brightness(.6)}
+@media print{.sheets-grid,.lightbox{display:none!important}}
 </style>
 </head>
 <body>
@@ -590,16 +601,17 @@ section{padding:clamp(64px,8vw,104px) 0}
     <h2 class="h2 rv rv-d1">300+ Realistic <em class="accent">Character Sheets</em></h2>
     <p class="lead rv rv-d2">Sabhi devta, deviyan aur zaroori characters ki ready-to-use sheets — full body + close-up ke saath, taaki tumhara character har scene mein ek jaisa dikhe. Neeche kuch examples hain jo course ke saath milenge.</p>
     <div class="sheets-grid">
-      <figure class="sheet s-tall rv"><img src="assets/img-31.webp" decoding="async" alt="Lord Ram character sheet, full body aur close-up" loading="lazy"><figcaption><small>Character Sheet</small>Lord Ram</figcaption></figure>
-      <figure class="sheet s-tall rv rv-d1"><img src="assets/img-32.webp" decoding="async" alt="Sita ji character sheet, full body aur close-up" loading="lazy"><figcaption><small>Character Sheet</small>Sita Ji</figcaption></figure>
-      <figure class="sheet s-tall rv rv-d2"><img src="assets/img-33.webp" decoding="async" alt="Hanuman ji character sheet, mandir mein" loading="lazy"><figcaption><small>Character Sheet</small>Hanuman Ji</figcaption></figure>
-      <figure class="sheet s-tall rv rv-d3"><img src="assets/img-34.webp" decoding="async" alt="Devi ji character sheet, laal saree aur golden mukut" loading="lazy"><figcaption><small>Character Sheet</small>Devi Ji</figcaption></figure>
-      <figure class="sheet s-med rv"><img src="assets/img-35.webp" decoding="async" alt="Lord Lakshman character sheet, full body aur close-up" loading="lazy"><figcaption><small>Character Sheet</small>Lakshman Ji</figcaption></figure>
-      <figure class="sheet s-med rv rv-d1"><img src="assets/img-36.webp" decoding="async" alt="Shiv ji character sheet, neelay shareer aur trishul ke saath" loading="lazy"><figcaption><small>Character Sheet</small>Shiv Ji</figcaption></figure>
-      <figure class="sheet s-med rv rv-d1"><img src="assets/img-37.webp" decoding="async" alt="Vishnu ji character sheet, chaar bhuja ke saath" loading="lazy"><figcaption><small>Character Sheet</small>Vishnu Ji</figcaption></figure>
-      <figure class="sheet s-med rv rv-d2"><img src="assets/img-38.webp" decoding="async" alt="Pahad par khade Varaha Avatar" loading="lazy"><figcaption><small>Character Sheet</small>Varaha Avatar</figcaption></figure>
+      <figure class="sheet s-tall rv"><img src="assets/img-31-preview.webp" draggable="false" decoding="async" alt="Lord Ram character sheet, full body aur close-up" loading="lazy"><figcaption><small>Character Sheet</small>Lord Ram</figcaption></figure>
+      <figure class="sheet s-tall rv rv-d1"><img src="assets/img-32-preview.webp" draggable="false" decoding="async" alt="Sita ji character sheet, full body aur close-up" loading="lazy"><figcaption><small>Character Sheet</small>Sita Ji</figcaption></figure>
+      <figure class="sheet s-tall rv rv-d2"><img src="assets/img-33-preview.webp" draggable="false" decoding="async" alt="Hanuman ji character sheet, mandir mein" loading="lazy"><figcaption><small>Character Sheet</small>Hanuman Ji</figcaption></figure>
+      <figure class="sheet s-tall rv rv-d3"><img src="assets/img-34-preview.webp" draggable="false" decoding="async" alt="Devi ji character sheet, laal saree aur golden mukut" loading="lazy"><figcaption><small>Character Sheet</small>Devi Ji</figcaption></figure>
+      <figure class="sheet s-med rv"><img src="assets/img-35-preview.webp" draggable="false" decoding="async" alt="Lord Lakshman character sheet, full body aur close-up" loading="lazy"><figcaption><small>Character Sheet</small>Lakshman Ji</figcaption></figure>
+      <figure class="sheet s-med rv rv-d1"><img src="assets/img-36-preview.webp" draggable="false" decoding="async" alt="Shiv ji character sheet, neelay shareer aur trishul ke saath" loading="lazy"><figcaption><small>Character Sheet</small>Shiv Ji</figcaption></figure>
+      <figure class="sheet s-med rv rv-d1"><img src="assets/img-37-preview.webp" draggable="false" decoding="async" alt="Vishnu ji character sheet, chaar bhuja ke saath" loading="lazy"><figcaption><small>Character Sheet</small>Vishnu Ji</figcaption></figure>
+      <figure class="sheet s-med rv rv-d2"><img src="assets/img-38-preview.webp" draggable="false" decoding="async" alt="Pahad par khade Varaha Avatar" loading="lazy"><figcaption><small>Character Sheet</small>Varaha Avatar</figcaption></figure>
     </div>
     <p class="sheet-hint rv">Kisi bhi sheet par tap karo, badi saaf dikhegi.</p>
+    <p class="sheet-note rv">Ye sirf preview hai — full quality character sheets sirf course students ko milti hain.</p>
     <div class="stats">
       <div class="stat rv"><div class="big"><span data-count="300">0</span>+</div><p>Character sheets course ke saath</p></div>
       <div class="stat rv rv-d1"><div class="big"><span data-count="35">0</span></div><p>Video lessons, 6 modules mein</p></div>
@@ -797,7 +809,7 @@ section{padding:clamp(64px,8vw,104px) 0}
   <a class="btn btn-gold" href="https://ig.me/m/ungraduate_aistudio">DM ‘COURSE’ Karo</a>
 </div>
 <figure class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Character sheet badi tasveer">
-  <img id="lbImg" src="" alt="">
+  <span class="lb-wrap"><img id="lbImg" src="" alt="" draggable="false"></span>
   <figcaption id="lbCap"></figcaption>
   <div class="lb-btns"><button type="button" id="lbPrev">← Pehle</button><button type="button" id="lbClose">Band karo ✕</button><button type="button" id="lbNext">Aage →</button></div>
 </figure>
@@ -1051,6 +1063,7 @@ section{padding:clamp(64px,8vw,104px) 0}
     "Caption aur hashtags ke saath reel post karo, phir result dekh kar agli reel behtar banao.": "Post the reel with caption and hashtags, then see the result and make the next one better.",
     "Koi jaldi nahi hai. Apni speed se seekho — course join karne ke baad lessons tumhare paas rahenge, jab chaaho dekho.": "No hurry. Learn at your own speed — after joining, the lessons stay with you, watch whenever you like.",
     "Kisi bhi sheet par tap karo, badi saaf dikhegi.": "Tap any sheet to see it big and clear.",
+    "Ye sirf preview hai — full quality character sheets sirf course students ko milti hain.": "This is only a preview — full-quality character sheets are given only to course students.",
     "Regular price": "Regular price",
     "Launch price · ek baar payment": "Launch price · one-time payment",
     "₹1,200 bachat": "Save ₹1,200",
@@ -1233,6 +1246,7 @@ section{padding:clamp(64px,8vw,104px) 0}
     "Caption aur hashtags ke saath reel post karo, phir result dekh kar agli reel behtar banao.": "कैप्शन और हैशटैग के साथ रील पोस्ट करें, फिर परिणाम देखकर अगली रील बेहतर बनाएँ।",
     "Koi jaldi nahi hai. Apni speed se seekho — course join karne ke baad lessons tumhare paas rahenge, jab chaaho dekho.": "कोई जल्दी नहीं है। अपनी गति से सीखें — जॉइन करने के बाद लेसन आपके पास रहेंगे, जब चाहें देखें।",
     "Kisi bhi sheet par tap karo, badi saaf dikhegi.": "किसी भी शीट पर टैप करें, बड़ी और साफ़ दिखेगी।",
+    "Ye sirf preview hai — full quality character sheets sirf course students ko milti hain.": "यह सिर्फ़ प्रीव्यू है — फ़ुल क्वालिटी कैरेक्टर शीट्स सिर्फ़ कोर्स के छात्रों को मिलती हैं।",
     "Regular price": "सामान्य कीमत",
     "Launch price · ek baar payment": "लॉन्च कीमत · एक बार भुगतान",
     "₹1,200 bachat": "₹1,200 बचत",
@@ -1380,6 +1394,7 @@ section{padding:clamp(64px,8vw,104px) 0}
     "Caption aur hashtags ke saath reel post karo, phir result dekh kar agli reel behtar banao.": "कॅप्शन आणि हॅशटॅगसह रील पोस्ट करा, मग निकाल पाहून पुढची रील चांगली बनवा.",
     "Koi jaldi nahi hai. Apni speed se seekho — course join karne ke baad lessons tumhare paas rahenge, jab chaaho dekho.": "काही घाई नाही. तुमच्या वेगाने शिका — जॉईन केल्यानंतर लेसन्स तुमच्याकडे राहतील, जेव्हा हवे तेव्हा पहा.",
     "Kisi bhi sheet par tap karo, badi saaf dikhegi.": "कोणत्याही शीटवर टॅप करा, मोठी आणि स्पष्ट दिसेल.",
+    "Ye sirf preview hai — full quality character sheets sirf course students ko milti hain.": "हे फक्त प्रीव्ह्यू आहे — फुल क्वालिटी कॅरेक्टर शीट्स फक्त कोर्सच्या विद्यार्थ्यांना मिळतात.",
     "Regular price": "नियमित किंमत",
     "Launch price · ek baar payment": "लॉन्च किंमत · एकदाच पेमेंट",
     "₹1,200 bachat": "₹1,200 बचत",
@@ -1701,6 +1716,26 @@ document.querySelectorAll("[data-reel]").forEach(function(card){
   lb.addEventListener("click",function(e){if(e.target===lb)hide();});
   document.addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;
     if(e.key==="Escape")hide();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1);});
+
+
+  /* Sheet screenshot deterrents: right-click, long-press, drag, shortcuts, tab-hidden blur.
+     Note: phone hardware screenshots cannot be blocked by any website. */
+  var sheetEls=Array.prototype.slice.call(document.querySelectorAll(".sheet,.sheet img,.lightbox,.lightbox img"));
+  sheetEls.forEach(function(el){
+    el.addEventListener("contextmenu",function(e){e.preventDefault();});
+    el.addEventListener("dragstart",function(e){e.preventDefault();});
+    el.addEventListener("selectstart",function(e){e.preventDefault();});
+  });
+  document.addEventListener("keydown",function(e){
+    var k=(e.key||"").toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&(k==="s"||k==="p"||k==="u")){e.preventDefault();}
+    if(k==="printscreen"){document.body.classList.add("sheets-blurred");setTimeout(function(){document.body.classList.remove("sheets-blurred");},1200);}
+  });
+  document.addEventListener("visibilitychange",function(){
+    document.body.classList.toggle("sheets-blurred",document.hidden);
+  });
+  window.addEventListener("blur",function(){document.body.classList.add("sheets-blurred");});
+  window.addEventListener("focus",function(){if(!document.hidden)document.body.classList.remove("sheets-blurred");});
 
   var fs=document.getElementById("faqSearch"),none=document.getElementById("faqNone");
   if(fs){fs.addEventListener("input",function(){var q=fs.value.trim().toLowerCase(),any=false;
