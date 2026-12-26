@@ -443,6 +443,16 @@ section{padding:clamp(64px,8vw,104px) 0}
 .lightbox .lb-wrap::after{content:"UG \00B7 PREVIEW";position:absolute;top:14px;right:12px;padding:6px 11px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(3,4,7,.45);color:rgba(255,255,255,.85);font-size:.64rem;font-weight:800;letter-spacing:.18em;pointer-events:none}
 body.sheets-blurred .sheet img,body.sheets-blurred .lightbox img{filter:blur(18px) brightness(.6)}
 @media print{.sheets-grid,.lightbox{display:none!important}}
+
+/* ===== Uniform sheets grid 2026-12-26: equal cards, no upar-niche ===== */
+.sheets-grid{grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
+.sheet.s-tall,.sheet.s-med,.sheet.s-wide{grid-column:auto;aspect-ratio:3/4;height:100%}
+.sheet{display:block;margin:0}
+.sheet img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.sheet.s-wide img{object-position:center 22%}
+.sheet figcaption{min-height:74px;display:flex;flex-direction:column;justify-content:flex-end}
+@media(max-width:920px){.sheets-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.sheets-grid{grid-template-columns:repeat(2,1fr);gap:12px}.sheet figcaption{min-height:66px;padding:36px 12px 12px;font-size:.84rem}.sheet::after{top:10px;right:8px;padding:4px 8px;font-size:.54rem}}
 </style>
 </head>
 <body>
